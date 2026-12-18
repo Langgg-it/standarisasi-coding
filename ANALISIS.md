@@ -57,11 +57,11 @@ penurunan kepercayaan terhadap rilis.
 
 ## Tabel Metrik Keberhasilan
 
-| Metrik | Baseline | Target 3 Bulan |
-| --- | ---: | ---: |
-| Coverage baris | 25% | >= 80% |
-| Coverage branch | Belum diukur | >= 70% |
-| Bug produksi per minggu | 1+ bug | <= 0.5 bug |
-| Pull request tanpa review | Tidak ada kontrol | 0 |
-| CI lulus sebelum merge | Tidak tersedia | 100% |
-| Waktu review pull request | Belum diukur | <= 24 jam |
+| Metrik                    |          Baseline | Target 3 Bulan |
+| ------------------------- | ----------------: | -------------: |
+| Coverage baris            |               25% |         >= 80% |
+| Coverage branch           |      Belum diukur |         >= 70% |
+| Bug produksi per minggu   |            1+ bug |     <= 0.5 bug |
+| Pull request tanpa review | Tidak ada kontrol |              0 |
+| CI lulus sebelum merge    |    Tidak tersedia |           100% |
+| Waktu review pull request |      Belum diukur |      <= 24 jam |

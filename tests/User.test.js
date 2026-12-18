@@ -49,7 +49,8 @@ describe('User', () => {
 
   test('should throw an error when age is negative', () => {
     // Arrange
-    const createUser = () => new User('Gilang Armadani', 'gilang@example.com', -1);
+    const createUser = () =>
+      new User('Gilang Armadani', 'gilang@example.com', -1);
 
     // Act
     const action = createUser;
@@ -60,7 +61,8 @@ describe('User', () => {
 
   test('should throw an error when age exceeds 150', () => {
     // Arrange
-    const createUser = () => new User('Gilang Armadani', 'gilang@example.com', 151);
+    const createUser = () =>
+      new User('Gilang Armadani', 'gilang@example.com', 151);
 
     // Act
     const action = createUser;
